@@ -1,0 +1,807 @@
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+}
+
+/* ===== LOGIN ===== */
+body.login {
+  min-height: 100vh;
+  background-image: url("imagenes/fondo.jpg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: contain;
+  background-color: #f8c6d8; /* rosado suave de relleno */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.login-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  border: 3px solid #f7a1c4;
+  width: 320px;
+  text-align: center;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-card button {
+  background: #f7a1c4;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-card button:hover {
+  background: #f38bb5;
+}
+
+/* ===== PANEL ===== */
+.hidden {
+  display: none;
+}
+
+#panel-container {
+  padding: 20px;
+}
+
+/* ===== LISTA REGALOS ===== */
+#lista-regalos h3 {
+  margin-top: 30px;
+  color: #444;
+}
+
+#lista-regalos ul {
+  list-style: none;
+  padding: 0;
+}
+
+#lista-regalos li {
+  background: white;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#lista-regalos button {
+  background: #f7a1c4;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#lista-regalos button:hover {
+  background: #f38bb5;
+}
+
+.elegido {
+  background: #eee;
+  opacity: 0.7;
+}
+
+/* ===== ADMIN ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.admin-grid ul {
+  list-style: none;
+  padding: 0;
+}
+
+.reset-btn {
+  margin-bottom: 15px;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ================= PANEL PRINCIPAL ================= */
+#panel-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fde2ea, #ffffff);
+  padding: 30px 15px;
+}
+
+/* Caja blanca central */
+.panel {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border: 3px solid #f3a6c8;
+}
+
+/* ================= SECTORES ================= */
+#lista-regalos h3 {
+  background: #f8c6d8;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin-top: 25px;
+  color: #6b2145;
+}
+
+/* ================= LISTA REGALOS ================= */
+#lista-regalos ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+#lista-regalos li {
+  background: #fff0f6;
+  border: 2px solid #f3a6c8;
+  border-radius: 12px;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ✨ EFECTO HOVER (como antes) */
+#lista-regalos li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* ================= BOTONES ================= */
+#lista-regalos button {
+  background: #f06292;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#lista-regalos button:hover {
+  background: #e91e63;
+}
+
+/* ================= REGALO ELEGIDO ================= */
+li.elegido {
+  background: #e0e0e0;
+  border-color: #bdbdbd;
+  color: #555;
+}
+
+/* ================= GIFT CARD ================= */
+li.giftcard {
+  background: #fff7d6;
+  border-color: #fbc02d;
+}
+
+/* ================= PANEL ADMIN ================= */
+/* ================= PANEL ADMIN (SUAVE) ================= */
+
+#panel-admin {
+  margin: 40px auto;
+  max-width: 1100px;
+  background: #fffafb; /* casi blanco */
+  border: 2px solid #f6c1d1;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+/* BOTÓN LIBERAR */
+.reset-btn {
+  background: #e75480;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.reset-btn:hover {
+  background: #d64570;
+}
+
+/* GRID */
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* COLUMNAS */
+.admin-disponibles,
+.admin-escogidos {
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid #f2f2f2;
+}
+
+/* TÍTULOS */
+.admin-disponibles h3,
+.admin-escogidos h3 {
+  margin-bottom: 12px;
+  color: #e75480;
+  font-weight: 600;
+}
+
+/* LISTAS */
+.admin-disponibles li,
+.admin-escogidos li {
+  padding: 8px 10px;
+  border-bottom: 1px solid #f2f2f2;
+  font-size: 14px;
+}
+
+/* BADGE USUARIO */
+.badge-user {
+  background: #f6c1d1;
+  color: #7a2e45;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  float: right;
+}
+/* ================= LISTA DE REGALOS ================= */
+
+#lista-regalos {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* TÍTULO DE CADA SECTOR */
+.sector-titulo {
+  margin: 40px 0 15px;
+  color: #d63384;
+  font-size: 22px;
+  border-left: 6px solid #f3a6c8;
+  padding-left: 12px;
+}
+
+/* GRID DE REGALOS */
+.regalos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* TARJETA */
+.regalo-card {
+  background: #fff;
+  border: 2px solid #f3a6c8;
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* HOVER COMO ANTES */
+.regalo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* TÍTULO REGALO */
+.regalo-card h4 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+/* BOTÓN */
+.regalo-card button {
+  background: #d63384;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.regalo-card button:hover {
+  background: #b82a6b;
+}
+
+/* OCUPADO */
+.regalo-card.ocupado {
+  background: #f8d7da;
+  border-color: #dc3545;
+}
+
+/* GIFT CARD */
+.regalo-card.giftcard {
+  background: #fff3cd;
+  border-color: #ffc107;
+}
+
+/* ================= PANEL ADMIN ================= */
+
+#panel-admin {
+  margin: 40px auto;
+  max-width: 1100px;
+  background: #fff0f6;
+  border: 3px solid #f3a6c8;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+/* BOTÓN LIBERAR TODO */
+.reset-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.reset-btn:hover {
+  background: #b02a37;
+}
+
+/* GRID ADMIN */
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* COLUMNAS */
+.admin-disponibles,
+.admin-escogidos {
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+  border: 2px solid #f3a6c8;
+}
+
+/* TÍTULOS */
+.admin-disponibles h3,
+.admin-escogidos h3 {
+  margin-bottom: 12px;
+  color: #d63384;
+}
+
+/* LISTAS */
+.admin-disponibles ul,
+.admin-escogidos ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* ITEMS */
+.admin-disponibles li,
+.admin-escogidos li {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* USUARIO BADGE */
+.badge-user {
+  background: #d63384;
+  color: white;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  float: right;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================= PÁGINA LISTA – MEJORA VISUAL ================= */
+
+/* Fondo general más elegante */
+#panel-container {
+  background: linear-gradient(180deg, #fff5f8, #fdeef6);
+}
+
+/* Encabezado superior */
+.header {
+  background: white;
+  border-radius: 16px;
+  padding: 14px 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* TÍTULO GENERAL */
+#panel-container h2 {
+  margin-top: 25px;
+  color: #9d174d;
+  font-weight: 700;
+}
+
+/* ===== SECCIÓN / CATEGORÍA ===== */
+.sector-titulo {
+  margin: 40px 0 18px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #fbcfe8, #fde2f0);
+  color: #831843;
+  font-size: 17px;
+  font-weight: 700;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* GRID DE REGALOS */
+.regalos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* ===== TARJETA REGALO ===== */
+.regalo-card {
+  background: white;
+  border-radius: 18px;
+  padding: 18px 16px;
+  text-align: center;
+  border: 1px solid #f3c6d6;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.regalo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* TÍTULO DEL REGALO */
+.regalo-card h4 {
+  margin: 0 0 10px;
+  font-size: 15px;
+  color: #374151;
+  font-weight: 600;
+}
+
+/* TEXTO SECUNDARIO */
+.regalo-card p {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+/* ===== BOTÓN ===== */
+.regalo-card button {
+  background: #ec4899;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.regalo-card button:hover {
+  background: #db2777;
+  transform: scale(1.05);
+}
+
+/* ===== REGALO OCUPADO ===== */
+.regalo-card.ocupado {
+  background: #fdf2f8;
+  border: 1px solid #f5a5c5;
+}
+
+.regalo-card.ocupado h4 {
+  color: #9f1239;
+}
+
+/* ===== GIFT CARD ===== */
+.regalo-card.giftcard {
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  border: 2px dashed #f59e0b;
+}
+
+.regalo-card.giftcard h4 {
+  color: #92400e;
+}
+/* ===== EFECTO HOVER BOTÓN ELEGIR ===== */
+.regalo-card button {
+  background: #ec4899;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 
+    background-color 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.25s ease;
+}
+
+/* AL PASAR EL CURSOR */
+.regalo-card button:hover {
+  background: #be185d;   /* más oscuro */
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 15px rgba(190, 24, 93, 0.35);
+}
+
+/* AL HACER CLICK */
+.regalo-card button:active {
+  transform: scale(0.97);
+}
+
+/* ===== ANIMACIÓN AL ELEGIR REGALO ===== */
+.regalo-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.regalo-card.seleccionado {
+  animation: popElegido 0.45s ease forwards;
+}
+
+@keyframes popElegido {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.07);
+    box-shadow: 0 10px 25px rgba(236, 72, 153, 0.4);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ===== MENSAJE DE AGRADECIMIENTO ===== */
+.mensaje-gracias {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.mensaje-gracias.hidden {
+  display: none;
+}
+
+.mensaje-contenido {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  max-width: 320px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  animation: aparecer 0.3s ease;
+}
+
+.mensaje-contenido h3 {
+  margin-bottom: 10px;
+  color: #ec4899;
+}
+
+.mensaje-contenido button {
+  margin-top: 15px;
+  background: #ec4899;
+  border: none;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* 🌸 MENSAJE BIENVENIDA LOGIN */
+.mensaje-bienvenida {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  background: rgba(255, 255, 255, 0.95);
+  padding: 22px 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  font-size: 1.1rem;
+  text-align: center;
+  color: #a14b6f;
+  opacity: 0;
+  transition: all 0.4s ease;
+  z-index: 9999;
+}
+
+.mensaje-bienvenida.show {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.mensaje-bienvenida span {
+  font-weight: 600;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 🌸 HEADER MEJORADO */
+.header {
+  max-width: 1100px;
+  margin: 25px auto;
+  padding: 18px 26px;
+  background: #ffffff;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Bienvenida */
+.bienvenida {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #8a3b5f;
+}
+
+.bienvenida .icono {
+  font-size: 2rem;
+}
+
+.bienvenida small {
+  display: block;
+  font-size: 0.75rem;
+  color: #b56b8a;
+  margin-bottom: 2px;
+}
+
+.bienvenida strong {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* 🔘 BOTÓN CERRAR SESIÓN */
+.logout-btn {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f6a1c2, #e97aa4);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(233, 122, 164, 0.4);
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(233, 122, 164, 0.55);
+}
+
+.logout-btn:active {
+  transform: scale(0.95);
+}body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ✨ Animación de entrada general */
+.fade-in {
+  animation: fadeInUp 0.6s ease both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.regalo-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.regalo-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 14px 30px rgba(236, 72, 153, 0.18);
+}
+
+.regalo-card.seleccionado {
+  animation: regaloElegido 0.6s ease forwards;
+}
+
+@keyframes regaloElegido {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.08);
+    box-shadow: 0 12px 30px rgba(236, 72, 153, 0.4);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.login-card {
+  animation: loginAppear 0.6s ease both;
+}
+
+@keyframes loginAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.texto-bienvenida {
+  color: #8e6dfc; /* rosado elegante */
+  font-weight: 500;
+  text-align: center;
+}

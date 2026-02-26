@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Baby Shower de Shofia</title>
+  <link rel="stylesheet" href="estilos.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">                                                                
+</head>
+<div id="mensaje-gracias" class="mensaje-gracias hidden">
+  <div class="mensaje-contenido">
+    <h3>🎉 ¡Gracias!</h3>
+    <p id="texto-gracias"></p>
+    <button onclick="cerrarMensaje()">Aceptar</button>
+  </div>
+</div>
+
+<span class="corazon">💗</span>
+<body class="login">
+
+<!-- LOGIN -->
+
+
+<div id="login-container" class="login-container">
+  <div class="login-card">
+<div id="mensaje-bienvenida" class="mensaje-bienvenida hidden">
+  <span id="texto-bienvenida"></span>
+</div>
+    <p class="texto-bienvenida"> Ingresa tu nombre y sé parte de este hermoso detalle para Sofía 💖🎁</p>
+    <input type="text" id="nombreInput" placeholder="Tu nombre">
+    <button onclick="login()">Ingresar</button>
+  </div>
+</div>
+
+<!-- PANEL -->
+
+<div id="panel-container" class="hidden">
+
+  <div class="header">
+  <div class="bienvenida">
+    <span class="icono">💖</span>
+    <div>
+      <small>Bienvenido/a</small>
+      <strong id="nombreUsuario"></strong>
+    </div>
+  </div>
+
+  <button class="logout-btn" onclick="cerrarSesion()">
+    Cerrar sesión
+  </button>
+</div>
+  <!-- ADMIN -->
+
+  <div id="panel-admin" class="hidden">
+    <h2>📋 Panel del organizador</h2>
+
+<button class="reset-btn" onclick="liberarTodo()">
+  🔓 Liberar todos los regalos
+</button>
+
+    <div class="admin-grid">
+      <div class="admin-disponibles">
+        <h3>🎁 Disponibles</h3>
+        <ul id="admin-disponibles"></ul>
+      </div>
+
+      <div class="admin-escogidos">
+        <h3>👤 Escogidos</h3>
+        <ul id="admin-escogidos"></ul>
+      </div>
+    </div>
+  </div>
+
+  <h2>🎁 Lista de Regalos</h2>
+  <div id="lista-regalos"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
